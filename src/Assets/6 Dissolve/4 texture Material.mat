@@ -21,7 +21,7 @@ Material:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_Name: 4 texture Material
-  m_Shader: {fileID: 4800000, guid: 933532a4fcc9baf4fa0491de14d08ed7, type: 3}
+  m_Shader: {fileID: -6465566751694194690, guid: 2386aa0c7ad8f2344b7a7ff4804cd5de, type: 3}
   m_Parent: {fileID: 0}
   m_ModifiedSerializedProperties: 0
   m_ValidKeywords: []
@@ -30,8 +30,7 @@ Material:
   m_EnableInstancingVariants: 0
   m_DoubleSidedGI: 0
   m_CustomRenderQueue: -1
-  stringTagMap:
-    RenderType: Opaque
+  stringTagMap: {}
   disabledShaderPasses:
   - MOTIONVECTORS
   m_LockedProperties: 
@@ -78,8 +77,20 @@ Material:
         m_Texture: {fileID: 0}
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
+    - _SampleTexture2D_2d9de7a3d82343d08a9c41b1f7d4d3f0_Texture_1_Texture2D:
+        m_Texture: {fileID: 2800000, guid: 39543b5d112517e45b32dd220e77aa74, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
     - _SampleTexture2D_396b52e355454db5a90b174ee8cee71a_Texture_1_Texture2D:
         m_Texture: {fileID: 2800000, guid: 3b9ccf58c6ae035458e41de40b0a9eee, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _SampleTexture2D_59e593fe018341c29bc7b23546b62ad3_Texture_1_Texture2D:
+        m_Texture: {fileID: 2800000, guid: 943930c888968bb4ba21a06cb08aa547, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _SampleTexture2D_91e6ae17bdf54492b516efd054eb727a_Texture_1_Texture2D:
+        m_Texture: {fileID: 2800000, guid: d7d83030474151249b3cbfb6a0a7d1ff, type: 3}
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
     - _SampleTexture2D_bf7da1fb1753493283328388d3144d04_Texture_1_Texture2D:
@@ -141,6 +152,7 @@ Material:
     - _WorkflowMode: 1
     - _XRMotionVectorsPass: 1
     - _ZWrite: 1
+    - _threshold: -0.26
     m_Colors:
     - _BaseColor: {r: 0.5, g: 0.5, b: 0.5, a: 1}
     - _Color: {r: 0.5, g: 0.5, b: 0.5, a: 1}

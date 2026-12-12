@@ -8,33 +8,33 @@
 
 ### ノイズ
 
-![結果](Result1.gif)
+![結果]("C:\Users\cyano\Downloads\新しいフォルダー (2)\PGWS4_9_noise\スクリーンショット 2026-12-11 222922.png")
 
 ### FBM
 
-![結果](Result2.gif)
+![結果]("C:\Users\cyano\Downloads\新しいフォルダー (2)\PGWS4_9_noise\スクリーンショット 2026-12-11 222931.png")
 
 ### パターン
 
-![結果](Result3.png)
+![結果]("C:\Users\cyano\Downloads\新しいフォルダー (2)\PGWS4_9_noise\スクリーンショット 2026-12-11 222922.png")
 
 ### ボロノイ図
 
-![結果](Result4.gif)
+![結果]("C:\Users\cyano\Downloads\新しいフォルダー (2)\PGWS4_9_noise\スクリーンショット 2026-12-11 222942.png")
 
 ### 炎
 
-![結果](Result5.gif)
+![結果]("C:\Users\cyano\Downloads\新しいフォルダー (2)\PGWS4_9_noise\スクリーンショット 2026-12-11 222947.png")
 
 ### ディゾルブ
 
-![結果](Result6.gif)
+![結果]("C:\Users\cyano\Downloads\新しいフォルダー (2)\PGWS4_9_noise\スクリーンショット 2026-12-11 222953.png")
 
 ### あなたの考えた素敵なシェーダー
 
-![結果](Result7.gif)
+![結果]("C:\Users\cyano\Downloads\新しいフォルダー (2)\PGWS4_9_noise\スクリーンショット 2026-12-12 144553.png")
 
--- 工夫した点：xxx
+-- 工夫した点：下から崩れるようにした
 
 ## 進め方
 
